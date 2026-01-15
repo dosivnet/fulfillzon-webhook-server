@@ -1,0 +1,23 @@
+{
+  "name": "fulfillzon-webhook-server",
+  "version": "1.0.0",
+  "description": "Webhook server for Taobao to Selldone integration",
+  "main": "fulfillzon-webhook-server.js",
+  "scripts": {
+    "start": "node fulfillzon-webhook-server.js",
+    "dev": "nodemon fulfillzon-webhook-server.js"
+  },
+  "keywords": ["selldone", "taobao", "webhook", "fulfillzon"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
